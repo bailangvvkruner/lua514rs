@@ -1,0 +1,17 @@
+[package]
+name = "lua514rs"
+version = "0.1.0"
+edition = "2021"
+description = "Lua 5.1.4 implementation in Rust: register bytecode VM + x64 JIT, aimed at LuaJIT-class speed"
+license = "MIT"
+
+[[bin]]
+name = "lua514rs"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+debug = false

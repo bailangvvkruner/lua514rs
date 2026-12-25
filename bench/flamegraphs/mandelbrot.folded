@@ -1,0 +1,6 @@
+luajit;_start;__libc_start_main;[libc.so.6];exit;[libc.so.6];[libc.so.6];[libc.so.6] 2178857
+luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::run_chunk_named;lua514rs::vm::run_chunk;lua514rs::vm::run_lua_function;lua514rs::vm::run_loop;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;lua514rs::jit::compute_liveness;<alloc::vec::Vec<u64> as alloc::vec::spec_from_elem::SpecFromElem>::from_elem::<alloc::alloc::Global>;malloc 500500
+luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::run_chunk_named;lua514rs::vm::run_chunk;lua514rs::vm::run_lua_function;lua514rs::vm::run_loop;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;malloc 537379
+luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::stdlib::set_cfunc;<lua514rs::state::State>::new_string;malloc;[libc.so.6] 500500
+luajit;lua514rs_jit_L0_p0_c113_id1 1394315287
+luajit;lua514rs_jit_L0_p0_c113_id1;[unknown] 2182029

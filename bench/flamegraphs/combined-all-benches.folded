@@ -1,0 +1,71 @@
+bench_nsieve;luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::run_chunk_named;lua514rs::vm::run_chunk;lua514rs::vm::run_lua_function;lua514rs::vm::run_loop;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;alloc::fmt::format::format_inner 500500
+bench_nsieve;luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::stdlib::set_cfunc;<lua514rs::state::State>::new_string;<hashbrown::map::HashMap<alloc::vec::Vec<u8>, *mut lua514rs::object::LuaString, std::hash::random::RandomState>>::get::<[u8]> 500500
+bench_nsieve;luajit;lua514rs_jit_L0_p0_c49_id1;lua514rs::jit::jit_call;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;<lua514rs::jit::Asm>::resolve;__libc_free 507064
+bench_nsieve;luajit;lua514rs_jit_L1_p2_c58_id2 751563412
+bench_nsieve;luajit;lua514rs_jit_L1_p2_c58_id2;lua514rs::jit::jit_get_table_raw 29359478
+bench_nsieve;luajit;lua514rs_jit_L1_p2_c58_id2;lua514rs::jit::jit_get_table_raw;trunc 3823052
+bench_n-body;luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::run_chunk_named;lua514rs::compiler::compile_chunk;<lua514rs::compiler::Parser>::block;<lua514rs::compiler::Parser>::for_stmt;<lua514rs::compiler::Parser>::block;<lua514rs::compiler::Parser>::exprlist;<lua514rs::compiler::Parser>::expr_bp;<lua514rs::compiler::Parser>::primary;<lua514rs::compiler::Parser>::suffix_chain;<lua514rs::compiler::Lexer>::next_token 500500
+bench_n-body;luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::run_chunk_named;lua514rs::vm::run_chunk;lua514rs::vm::run_lua_function;lua514rs::vm::run_loop;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;<lua514rs::jit::Asm>::label;malloc;[libc.so.6] 670013
+bench_n-body;luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::run_chunk_named;lua514rs::vm::run_chunk;lua514rs::vm::run_lua_function;lua514rs::vm::run_loop;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;lua514rs::jit::compute_liveness 527039
+bench_n-body;luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::stdlib::set_cfunc;<lua514rs::state::State>::new_string;malloc;[libc.so.6] 500500
+bench_n-body;luajit;lua514rs_jit_L0_p0_c237_id1 17440293
+bench_n-body;luajit;lua514rs_jit_L0_p0_c237_id1;lua514rs::jit::jit_call;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;<lua514rs::jit::Asm>::label;<hashbrown::raw::RawTable<;<std::hash::random::RandomState as core::hash::BuildHasher>::hash_one::<&alloc::string::String> 818959
+bench_n-body;luajit;lua514rs_jit_L0_p0_c237_id1;lua514rs::jit::jit_call;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;alloc::fmt::format::format_inner;core::fmt::write;<u64 as core::fmt::Display>::fmt;<alloc::string::String as core::fmt::Write>::write_str;<alloc::raw_vec::RawVecInner<_>>::reserve::do_reserve_and_handle::<alloc::alloc::Global>;<alloc::raw_vec::RawVecInner>::finish_grow;realloc;[libc.so.6] 1066233
+bench_n-body;luajit;lua514rs_jit_L20_p3_c129_id3 2104105481
+bench_mandelbrot;luajit;_start;__libc_start_main;[libc.so.6];exit;[libc.so.6];[libc.so.6];[libc.so.6] 2178857
+bench_mandelbrot;luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::run_chunk_named;lua514rs::vm::run_chunk;lua514rs::vm::run_lua_function;lua514rs::vm::run_loop;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;lua514rs::jit::compute_liveness;<alloc::vec::Vec<u64> as alloc::vec::spec_from_elem::SpecFromElem>::from_elem::<alloc::alloc::Global>;malloc 500500
+bench_mandelbrot;luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::run_chunk_named;lua514rs::vm::run_chunk;lua514rs::vm::run_lua_function;lua514rs::vm::run_loop;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;malloc 537379
+bench_mandelbrot;luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::stdlib::set_cfunc;<lua514rs::state::State>::new_string;malloc;[libc.so.6] 500500
+bench_mandelbrot;luajit;lua514rs_jit_L0_p0_c113_id1 1394315287
+bench_mandelbrot;luajit;lua514rs_jit_L0_p0_c113_id1;[unknown] 2182029
+bench_fannkuch-redux;luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::run_chunk_named;lua514rs::vm::run_chunk;lua514rs::vm::run_lua_function;lua514rs::vm::run_loop;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;<lua514rs::jit::Asm>::label;malloc;[libc.so.6] 500500
+bench_fannkuch-redux;luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::stdlib::set_cfunc;<lua514rs::state::State>::new_string;malloc;[libc.so.6] 500500
+bench_fannkuch-redux;luajit;lua514rs_jit_L0_p0_c34_id1;lua514rs::jit::jit_call;lua514rs::jit::get_or_compile;lua514rs::jit::analyze_types 763434
+bench_fannkuch-redux;luajit;lua514rs_jit_L0_p0_c34_id1;lua514rs::jit::jit_call;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto 660528
+bench_fannkuch-redux;luajit;lua514rs_jit_L0_p0_c34_id1;lua514rs::jit::jit_call;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;<hashbrown::map::HashMap<usize, ;<hashbrown::raw::RawTable<;<std::hash::random::RandomState as core::hash::BuildHasher>::hash_one::<&usize> 519139
+bench_fannkuch-redux;luajit;lua514rs_jit_L1_p1_c179_id2 8372561675
+bench_fannkuch-redux;luajit;lua514rs_jit_L1_p1_c179_id2;[unknown] 4359273
+bench_spectral-norm;luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::run_chunk_named;lua514rs::vm::run_chunk;lua514rs::vm::run_lua_function;lua514rs::vm::run_loop;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;<lua514rs::jit::Asm>::resolve;<std::hash::random::RandomState as core::hash::BuildHasher>::hash_one::<&alloc::string::String>;<core::hash::sip::Hasher<core::hash::sip::Sip13Rounds> as core::hash::Hasher>::write 487654
+bench_spectral-norm;luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::run_chunk_named;lua514rs::vm::run_chunk;lua514rs::vm::run_lua_function;lua514rs::vm::run_loop;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;lua514rs::jit::analyze_types 487654
+bench_spectral-norm;luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::stdlib::set_cfunc;<lua514rs::state::State>::new_string;<hashbrown::map::HashMap<alloc::vec::Vec<u8>, *mut lua514rs::object::LuaString, std::hash::random::RandomState>>::get::<[u8]> 500500
+bench_spectral-norm;luajit;lua514rs_jit_L16_p4_c14_id2;lua514rs::jit::jit_call;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;<lua514rs::jit::Asm>::label;<hashbrown::raw::RawTable<;<std::hash::random::RandomState as core::hash::BuildHasher>::hash_one::<&alloc::string::String>;<core::hash::sip::Hasher<core::hash::sip::Sip13Rounds> as core::hash::Hasher>::write 643207
+bench_spectral-norm;luajit;lua514rs_jit_L2_p3_c33_id3 1124549761
+bench_spectral-norm;luajit;lua514rs_jit_L9_p3_c33_id6 1160981508
+bench_spectral-norm;luajit;lua514rs_leaf_L1_p2_c16_id5 529377569
+bench_binary-trees;luajit;[[heap]];<lua514rs::state::State>::new_table;malloc;[libc.so.6];[unknown] 7677633
+bench_binary-trees;luajit;[unknown];<lua514rs::state::State>::new_table;malloc;[libc.so.6];[unknown] 1546713
+bench_binary-trees;luajit;[unknown];[libc.so.6];[unknown] 5495514
+bench_binary-trees;luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::run_chunk_named;lua514rs::vm::run_chunk;lua514rs::vm::run_lua_function;lua514rs::vm::run_loop;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;<hashbrown::map::HashMap<usize, ;<std::hash::random::RandomState as core::hash::BuildHasher>::hash_one::<&usize>;<core::hash::sip::Hasher<core::hash::sip::Sip13Rounds> as core::hash::Hasher>::write 484449
+bench_binary-trees;luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::run_chunk_named;lua514rs::vm::run_chunk;lua514rs::vm::run_lua_function;lua514rs::vm::run_loop;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;<lua514rs::jit::Asm>::resolve;[libc.so.6] 484449
+bench_binary-trees;luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::stdlib::set_cfunc;lua514rs::vm::table_raw_set;<lua514rs::object::Table>::hash_set;<lua514rs::object::Table>::hash_resize;[libc.so.6] 500500
+bench_binary-trees;luajit;lua514rs_jit_L0_p0_c108_id1 3004707
+bench_binary-trees;luajit;lua514rs_jit_L0_p0_c108_id1;lua514rs::jit::jit_call;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;<lua514rs::jit::Asm>::resolve 1344996
+bench_binary-trees;luajit;lua514rs_jit_L0_p0_c108_id1;lua514rs::jit::jit_call;lua514rs::stdlib::base_collectgarbage;<lua514rs::state::State>::collect_garbage_inner 149469032
+bench_binary-trees;luajit;lua514rs_jit_L0_p0_c108_id1;lua514rs::jit::jit_call;lua514rs::stdlib::base_collectgarbage;<lua514rs::state::State>::collect_garbage_inner;<lua514rs::state::State>::mark_value 58475332
+bench_binary-trees;luajit;lua514rs_jit_L0_p0_c108_id1;lua514rs::jit::jit_call;lua514rs::stdlib::base_collectgarbage;<lua514rs::state::State>::collect_garbage_inner;[unknown] 2166995
+bench_binary-trees;luajit;lua514rs_jit_L0_p0_c108_id1;lua514rs::jit::jit_call;lua514rs::stdlib::base_collectgarbage;<lua514rs::state::State>::collect_garbage_inner;__libc_free 2162766
+bench_binary-trees;luajit;lua514rs_jit_L0_p0_c108_id1;lua514rs::jit::jit_call;lua514rs::stdlib::base_collectgarbage;<lua514rs::state::State>::collect_garbage_inner;__libc_free;[libc.so.6] 10821294
+bench_binary-trees;luajit;lua514rs_jit_L0_p0_c108_id1;lua514rs::jit::jit_call;lua514rs::stdlib::base_collectgarbage;<lua514rs::state::State>::collect_garbage_inner;__libc_free;[libc.so.6];[libc.so.6] 15124100
+bench_binary-trees;luajit;lua514rs_jit_L0_p0_c108_id1;lua514rs::jit::jit_call;lua514rs::stdlib::base_collectgarbage;<lua514rs::state::State>::collect_garbage_inner;__libc_free;[libc.so.6];[libc.so.6];[libc.so.6] 2161279
+bench_binary-trees;luajit;lua514rs_jit_L0_p0_c108_id1;lua514rs::jit::jit_get_table_raw 2015773
+bench_binary-trees;luajit;lua514rs_jit_L0_p0_c108_id1;lua514rs::jit::jit_get_table_raw;trunc 1518733
+bench_binary-trees;luajit;lua514rs_jit_L11_p1_c27_id3 182510357
+bench_binary-trees;luajit;lua514rs_jit_L11_p1_c27_id3;lua514rs::jit::jit_get_table_raw 16161280
+bench_binary-trees;luajit;lua514rs_jit_L11_p1_c27_id3;lua514rs::jit::jit_get_table_raw;trunc 10656531
+bench_binary-trees;luajit;lua514rs_jit_L1_p1_c30_id2 158981591
+bench_binary-trees;luajit;lua514rs_jit_L1_p1_c30_id2;[libc.so.6];[unknown] 9140362
+bench_binary-trees;luajit;lua514rs_jit_L1_p1_c30_id2;lua514rs::jit::jit_new_table 42651859
+bench_binary-trees;luajit;lua514rs_jit_L1_p1_c30_id2;lua514rs::jit::jit_new_table;<lua514rs::state::State>::collect_garbage_inner 281271904
+bench_binary-trees;luajit;lua514rs_jit_L1_p1_c30_id2;lua514rs::jit::jit_new_table;<lua514rs::state::State>::collect_garbage_inner;<lua514rs::state::State>::mark_value 103779898
+bench_binary-trees;luajit;lua514rs_jit_L1_p1_c30_id2;lua514rs::jit::jit_new_table;<lua514rs::state::State>::collect_garbage_inner;__libc_free 8647986
+bench_binary-trees;luajit;lua514rs_jit_L1_p1_c30_id2;lua514rs::jit::jit_new_table;<lua514rs::state::State>::collect_garbage_inner;__libc_free;[libc.so.6] 21622337
+bench_binary-trees;luajit;lua514rs_jit_L1_p1_c30_id2;lua514rs::jit::jit_new_table;<lua514rs::state::State>::collect_garbage_inner;__libc_free;[libc.so.6];[libc.so.6] 60427956
+bench_binary-trees;luajit;lua514rs_jit_L1_p1_c30_id2;lua514rs::jit::jit_new_table;<lua514rs::state::State>::collect_garbage_inner;__libc_free;[libc.so.6];[libc.so.6];[libc.so.6] 21597668
+bench_binary-trees;luajit;lua514rs_jit_L1_p1_c30_id2;lua514rs::jit::jit_new_table;<lua514rs::state::State>::new_table 48901032
+bench_binary-trees;luajit;lua514rs_jit_L1_p1_c30_id2;lua514rs::jit::jit_new_table;<lua514rs::state::State>::new_table;malloc 46748136
+bench_binary-trees;luajit;lua514rs_jit_L1_p1_c30_id2;lua514rs::jit::jit_new_table;<lua514rs::state::State>::new_table;malloc;[libc.so.6] 103260534
+bench_binary-trees;luajit;lua514rs_jit_L1_p1_c30_id2;lua514rs::jit::jit_new_table;<lua514rs::state::State>::new_table;malloc;[libc.so.6];[libc.so.6] 7237545
+bench_binary-trees;luajit;lua514rs_jit_L1_p1_c30_id2;lua514rs::jit::jit_new_table;<lua514rs::state::State>::new_table;malloc;[libc.so.6];[libc.so.6];__default_morecore;sbrk;brk;[unknown] 1531891
+bench_binary-trees;luajit;lua514rs_jit_L1_p1_c30_id2;lua514rs::jit::jit_new_table;<lua514rs::state::State>::new_table;malloc;[libc.so.6];[unknown] 2950108
+bench_binary-trees;luajit;lua514rs_jit_L1_p1_c30_id2;lua514rs::jit::jit_new_table;malloc 17304072
+bench_binary-trees;luajit;lua514rs_jit_L1_p1_c30_id2;lua514rs::jit::jit_new_table;malloc;[libc.so.6] 40713949

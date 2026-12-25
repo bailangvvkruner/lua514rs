@@ -1,0 +1,6 @@
+luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::run_chunk_named;lua514rs::vm::run_chunk;lua514rs::vm::run_lua_function;lua514rs::vm::run_loop;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;alloc::fmt::format::format_inner 500500
+luajit;_start;__libc_start_main;[libc.so.6];main;std::sys::backtrace::__rust_begin_short_backtrace::<fn;lua514rs::main;lua514rs::stdlib::set_cfunc;<lua514rs::state::State>::new_string;<hashbrown::map::HashMap<alloc::vec::Vec<u8>, *mut lua514rs::object::LuaString, std::hash::random::RandomState>>::get::<[u8]> 500500
+luajit;lua514rs_jit_L0_p0_c49_id1;lua514rs::jit::jit_call;lua514rs::jit::get_or_compile;lua514rs::jit::compile_proto;<lua514rs::jit::Asm>::resolve;__libc_free 507064
+luajit;lua514rs_jit_L1_p2_c58_id2 751563412
+luajit;lua514rs_jit_L1_p2_c58_id2;lua514rs::jit::jit_get_table_raw 29359478
+luajit;lua514rs_jit_L1_p2_c58_id2;lua514rs::jit::jit_get_table_raw;trunc 3823052
